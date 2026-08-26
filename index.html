@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | مدیریت کارها</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <div>
+                <h1>TaskFlow</h1>
+                <p>کارهای خودت را مدیریت کن</p>
+            </div>
+            <button id="themeBtn" aria-label="تغییر حالت">🌙</button>
+        </header>
+
+        <main>
+            <section class="add-task">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="کار جدید را وارد کن..."
+                    maxlength="100"
+                >
+                <button id="addBtn">اضافه کردن</button>
+            </section>
+
+            <section class="controls">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="جستجو در کارها..."
+                >
+
+                <div class="filters">
+                    <button class="filter active" data-filter="all">همه</button>
+                    <button class="filter" data-filter="active">در انتظار</button>
+                    <button class="filter" data-filter="completed">انجام‌شده</button>
+                </div>
+            </section>
+
+            <section class="stats">
+                <span id="totalTasks">0 کار</span>
+                <span id="completedTasks">0 انجام‌شده</span>
+            </section>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">هنوز کاری اضافه نکردی ✨</p>
+        </main>
+
+        <footer>
+            <p>TaskFlow — Portfolio Project</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
